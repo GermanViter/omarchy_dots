@@ -16,7 +16,6 @@
 node_modules/
 raycast/
 karabiner/
-lazy-lock.json
 nvim-pack-lock.json
 
 # Local/Private overrides
