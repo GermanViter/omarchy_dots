@@ -12,10 +12,6 @@ local config = {
 		vim.lsp.enable("ruff")
 		vim.lsp.enable("nixd")
 		vim.lsp.enable("clangd")
-
-		vim.lsp.config("jdtls", {
-		  cmd = { "/home/germanviter/.local/share/zed/extensions/work/java/jdtls/1.61.0/bin/jdtls" },
-		})
 		vim.lsp.enable("jdtls")
 
 		vim.lsp.config("lua_ls", {
