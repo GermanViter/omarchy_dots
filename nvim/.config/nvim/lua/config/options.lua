@@ -1,6 +1,23 @@
--- Options are automatically loaded before lazy.nvim startup.
-require("config.remote_clipboard").setup()
+vim.o.number = true
+vim.o.relativenumber = true
+vim.o.mouse = "a"
+vim.o.showmode = false
 
-vim.opt.relativenumber = true
-vim.opt.smoothscroll = false
-vim.g.autoformat = false
+vim.o.clipboard = "unnamedplus"
+
+vim.o.breakindent = true
+vim.o.undofile = true
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.signcolumn = "yes"
+vim.o.updatetime = 250
+vim.o.timeoutlen = 300
+vim.o.splitright = true
+vim.o.splitbelow = true
+vim.o.inccommand = "split"
+vim.o.cursorline = true
+vim.o.scrolloff = 15
+vim.o.confirm = true
+vim.o.tabstop = 4
+vim.o.shiftwidth = 4
+vim.o.winborder = "double"

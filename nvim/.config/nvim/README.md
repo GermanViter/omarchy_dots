@@ -1,4 +1,4 @@
-# 💤 LazyVim
-
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+to run: 
+```
+nix run "git+https://github.com/sergentbne/nvim-config.git"
+```
