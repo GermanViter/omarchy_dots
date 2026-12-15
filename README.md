@@ -6,6 +6,7 @@ Personal configuration files and environment settings for Linux.
 - [Overview](#overview)
 - [Themes](#themes)
 - [Plugins](#plugins)
+- [Neovim](#neovim)
 - [Managed Applications](#managed-applications)
 - [Dependencies](#dependencies)
 - [Installation](#installation)
@@ -57,10 +58,18 @@ The Omarchy plugins I use. See [Omarchy Plugins](#omarchy-plugins) for how they 
   </tr>
 </table>
 
+## Neovim
+
+The Neovim config in `nvim/` is based on [sergentbne/nvim-config](https://github.com/sergentbne/nvim-config), with these changes:
+
+- **Theme**: the colorscheme follows the active Omarchy theme, so Neovim changes when the system theme does.
+- **Harpoon**: added [harpoon.nvim](https://github.com/ThePrimeagen/harpoon/tree/harpoon2) for marking files and jumping between them.
+- **Java LSP**: added the `jdtls` language server.
+
 ## Managed Applications
 
 - **Terminal/Shell**: [Zsh](https://www.zsh.org/)
-- **Editors**: [Neovim](https://neovim.io/) (LazyVim)
+- **Editors**: [Neovim](https://neovim.io/) (based on [sergentbne/nvim-config](https://github.com/sergentbne/nvim-config))
 - **Prompt**: [Starship](https://starship.rs/)
 - **UI/Window Management**: [Kitty](https://sw.kovidgoyal.net/kitty/), Hyprland keybindings
 - **CLI Tools**: [Fastfetch](https://github.com/fastfetch-cli/fastfetch), [Bat](https://github.com/sharkdp/bat) 
