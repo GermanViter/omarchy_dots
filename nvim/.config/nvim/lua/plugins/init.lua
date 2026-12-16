@@ -13,4 +13,5 @@ return {
 	require("plugins.todo-comment"),
 	require("plugins.trouble"),
 	require("plugins.tiny-inline-diagnostic"),
+	require("plugins.harpoon"),
 }
