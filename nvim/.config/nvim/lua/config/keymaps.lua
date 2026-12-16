@@ -11,10 +11,14 @@ vim.keymap.set("n", "<C-l>", "<C-w><C-l>", { desc = "Move focus to the right win
 vim.keymap.set("n", "<C-j>", "<C-w><C-j>", { desc = "Move focus to the lower window" })
 vim.keymap.set("n", "<C-k>", "<C-w><C-k>", { desc = "Move focus to the upper window" })
 
-vim.keymap.set("n", "<leader>n", function()
-	vim.api.nvim_open_tabpage(0, true, {})
-	require("mini.files").open(vim.api.nvim_buf_get_name(0))
-end, { desc = "Open file in [N]ew tab" })
+vim.keymap.set("n", "<C-d>", "<C-d>zz")
+vim.keymap.set("n", "<C-u>", "<C-u>zz")
+vim.keymap.set("n", "<C-f>", "<C-f>zz")
+vim.keymap.set("n", "<C-b>", "<C-b>zz")
+
+vim.keymap.set("n", "<leader>pv", vim.cmd.Ex, { desc = "Open netrw" })
+
+vim.keymap.set("n", "<leader>n", vim.cmd.Texplore, { desc = "Open netrw in [N]ew tab" })
 
 vim.keymap.set("n", "<leader>tu", function()
 	local config = vim.diagnostic.config()
